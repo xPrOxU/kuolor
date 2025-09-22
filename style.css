@@ -1,0 +1,39 @@
+.container{
+    text-align: center;
+    line-height: 100px;
+    display: grid;
+    border: 2px solid orangered;
+}
+h1{
+    text-align: center;
+}
+#k1 {
+    text-align: center;
+    line-height: 100px;
+    border: 2px solid yellow;
+    background-color: blueviolet;
+}
+#k2 {
+    text-align: center;
+    line-height: 100px;
+    border: 2px solid yellow;
+    background-color: rgb(323, 12, 43);
+}
+#k3 {
+    text-align: center;
+    line-height: 100px;
+    border: 2px solid yellow;
+    background-color: rgba(12, 143, 54, 0.5);
+}
+#k4 {
+    text-align: center;
+    line-height: 100px;
+    border: 2px solid yellow;
+    background-color: hsl(31, 67%, 50%);
+}
+#k5 {
+    text-align: center;
+    line-height: 100px;
+    border: 2px solid yellow;
+    background-color: hsla(54, 35%, 90%, 0.7);
+}
